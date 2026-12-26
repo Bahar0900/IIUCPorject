@@ -12,6 +12,7 @@ ShopEase is a single-page online shopping web application built with HTML5, CSS3
 - **Search, Filter & Sort:** Live search by product name, category filtering (`All`, `Electronics`, `Fashion`, `Books`, `Accessories`), and price sorting (`Low to High` / `High to Low`).
 - **Shopping Cart:** Add/remove products, increase or decrease item quantities, and automatically calculate total item count, subtotal, and total price.
 - **Checkout & Validation:** Customer information form (Full Name, Email, Phone Number, Delivery Address), live order summary, client-side form validation, and an order confirmation message.
+- **Dark/Light Mode Toggle:** Simple navbar button to switch between light and dark themes.
 
 ## Technologies Used
 - **HTML5** – Semantic single-page structure (`index.html`)

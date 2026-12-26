@@ -136,6 +136,20 @@ body {
     left: -4px;
 }
 
+.theme-btn {
+    background-color: #334155;
+    color: #fff;
+    border: 1px solid #475569;
+    padding: 6px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.theme-btn:hover {
+    background-color: #475569;
+}
+
 /* Home & Hero Section */
 .hero-banner {
     background-color: #2563eb;
@@ -453,4 +467,50 @@ body {
     .hero-banner h1 {
         font-size: 28px;
     }
+}
+
+/* Dark Mode Styles */
+body.dark-mode {
+    background-color: #0f172a;
+    color: #f1f5f9;
+}
+
+body.dark-mode .section-title,
+body.dark-mode .category-card h3 {
+    color: #f1f5f9;
+}
+
+body.dark-mode .products-section,
+body.dark-mode .checkout-section {
+    background-color: #1e293b;
+}
+
+body.dark-mode .category-card,
+body.dark-mode .product-card,
+body.dark-mode .cart-item,
+body.dark-mode .summary-box,
+body.dark-mode .checkout-form {
+    background-color: #0f172a;
+    border-color: #334155;
+    color: #f1f5f9;
+}
+
+body.dark-mode .product-category,
+body.dark-mode .empty-message {
+    color: #94a3b8;
+}
+
+body.dark-mode .controls input,
+body.dark-mode .controls select,
+body.dark-mode .form-group input,
+body.dark-mode .form-group textarea {
+    background-color: #1e293b;
+    color: #f1f5f9;
+    border-color: #475569;
+}
+
+body.dark-mode .qty-btn {
+    background-color: #334155;
+    color: #f1f5f9;
+    border-color: #475569;
 }

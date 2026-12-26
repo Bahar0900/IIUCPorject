@@ -78,6 +78,7 @@ const checkoutTotalEl = document.getElementById("checkout-total");
 const checkoutFormEl = document.getElementById("checkout-form");
 const formErrorEl = document.getElementById("form-error");
 const orderConfirmationEl = document.getElementById("order-confirmation");
+const themeToggleBtn = document.getElementById("theme-toggle");
 
 // 4. Display a list of products on the page
 function displayProducts(items) {
@@ -283,11 +284,22 @@ checkoutFormEl.addEventListener("submit", function (event) {
     renderCart();
 });
 
-// 11. Listen for Search, Filter, and Sort changes
+// 11. Toggle Dark / Light Mode
+themeToggleBtn.addEventListener("click", function () {
+    document.body.classList.toggle("dark-mode");
+
+    if (document.body.classList.contains("dark-mode")) {
+        themeToggleBtn.textContent = "Light Mode";
+    } else {
+        themeToggleBtn.textContent = "Dark Mode";
+    }
+});
+
+// 12. Listen for Search, Filter, and Sort changes
 searchInputEl.addEventListener("input", updateProductList);
 categoryFilterEl.addEventListener("change", updateProductList);
 sortSelectEl.addEventListener("change", updateProductList);
 
-// 12. Show all products when the page first loads
+// 13. Show all products when the page first loads
 displayProducts(products);
 renderCart();
